@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "functions": {
+    "api/index.py": {
+      "excludeFiles": "smoke_test.py",
+      "includeFiles": "{data,widgets}/**"
+    }
+  },
+  "routes": [
+    { "src": "/mcp(?:/.*)?", "dest": "/api/index.py" }
+  ]
+}
